@@ -1259,3 +1259,7 @@ A curated list of awesome LLM frameworks, libraries and software.
 * [AI-Efficiency/Awesome-Model-Quantization](https://github.com/AI-Efficiency/Awesome-Model-Quantization) - A curated collection of papers, benchmarks, surveys, and tools for model quantization, covering low-bit networks, LLMs, multimodal and generative models, vector and lattice quantization, and efficient deployment.
 * [Player-YN/BrowserKitten](https://github.com/Player-YN/BrowserKitten) - A Chrome side-panel agent for your signed-in browser. Read pages, take action, create files, and run local follow-ups. Bring your own models.
 * [prooflinedev/yek](https://github.com/prooflinedev/yek) - A fast Rust based tool to serialize text-based files in a repository or directory for LLM consumption
+
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; local MCP install: `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
